@@ -1,0 +1,17 @@
+{
+  "name": "جدول المحاضرات الذكي",
+  "short_name": "المحاضرات",
+  "description": "نظام متكامل لإدارة المحاضرات والواجبات والامتحانات",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#3498db",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
